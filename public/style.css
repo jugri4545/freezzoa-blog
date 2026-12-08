@@ -106,7 +106,7 @@ a:hover { color: #7A2A20; }
 /* About */
 .about { display: flex; flex-wrap: wrap; gap: 48px 80px; }
 .about-intro { flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px; }
-.profile { width: 100%; max-width: 300px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 160px 160px 18px 18px; margin-bottom: 20px; display: block; }
+.profile { width: 100%; max-width: 300px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 160px 160px 18px 18px; margin-bottom: 20px; background: rgba(150, 196, 242, 0.4); display: block; }
 .about-intro h2 { margin: 0; font-family: var(--serif); font-size: 48px; }
 .about-intro p { margin: 0; font-size: 16px; line-height: 1.75; color: var(--muted); }
 .facts { flex: 2 1 480px; margin: 0; padding: 0; list-style: none; border-top: 1.5px solid var(--ink); }
@@ -125,7 +125,7 @@ a:hover { color: #7A2A20; }
   .wrap { padding: 0 20px; }
   .hero { padding-top: 56px; padding-bottom: 80px; }
   .hero h1 { font-size: 38px; }
-  .section-title, .profile { width: 100%; max-width: 300px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 160px 160px 18px 18px; margin-bottom: 20px; display: block; }
+  .section-title, .profile { width: 100%; max-width: 300px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 160px 160px 18px 18px; margin-bottom: 20px; background: rgba(150, 196, 242, 0.4); display: block; }
 .about-intro h2 { font-size: 34px; margin-bottom: 40px; }
   .hint { margin-top: -24px; }
   .about-intro { align-items: center; text-align: center; }
