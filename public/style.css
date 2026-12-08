@@ -319,3 +319,6 @@ a:hover { color: var(--s-dark); }
 .group-head { border-bottom: 1px solid rgba(42,36,32,.25); }
 .paper { box-shadow: none; border: 1px solid rgba(42,36,32,.12); }
 .mode, .detail-info { border-radius: 10px; }
+
+/* group titles: no highlight color */
+.hl { background: none !important; padding: 0; }
