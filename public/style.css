@@ -83,8 +83,25 @@ a:hover { color: #7A2A20; }
 .detail-info a { font-weight: 700; color: var(--t); }
 .f-pink { --c: var(--pink); --offset: 18%; }
 .f-sky { --c: var(--sky); --offset: 36%; }
-.f-mauve { --c: var(--mauve); --offset: 10%; }
-.f-red { --c: var(--red); --t: var(--red-ink); --offset: 50%; }
+.f-mauve { --c: var(--mauve); --offset: 0; }
+.f-red { --c: var(--red); --t: var(--red-ink); --offset: 0; }
+
+
+/* Consulting groups */
+.group { margin-top: 72px; }
+.group:first-of-type { margin-top: 0; }
+.group-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1.5px solid var(--ink); }
+.group-num { font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--muted); }
+.group-title { margin: 0; font-family: var(--serif); font-size: 30px; font-weight: 700; }
+.group-desc { margin: 0; font-size: 15px; color: var(--muted); flex-basis: 100%; }
+@media (min-width: 641px) { .group-desc { flex-basis: auto; margin-left: auto; } }
+.modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.mode { background: rgba(255,255,255,.35); border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.6; }
+.mode strong { display: block; font-size: 15px; margin-bottom: 4px; }
+.lead-note { margin: 0 0 20px; font-size: 15px; font-weight: 500; }
+.f-blue { --c: var(--blue); --offset: 0; }
+.f-olive2 { --c: var(--olive); --offset: 22%; }
+.folder:first-child .folder-head { border-top-left-radius: 0; }
 
 /* Content cards */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px 32px; }
@@ -126,6 +143,8 @@ a:hover { color: #7A2A20; }
   .hero h1 { font-size: 38px; }
   .section-title, .about-intro h2 { font-size: 34px; margin-bottom: 40px; }
   .hint { margin-top: -24px; }
+  .modes { grid-template-columns: minmax(0, 1fr); }
+  .group-title { font-size: 24px; }
   .about-intro { align-items: center; text-align: center; }
     .folder-tab { margin-left: 0; }
   .folder-head { padding: 22px 22px; border-top-left-radius: 0; gap: 16px; }

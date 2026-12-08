@@ -11,4 +11,4 @@ Cloudflare Workers로 배포합니다. `wrangler.jsonc`가 `public` 폴더를 �
 Cloudflare 빌드 설정: Build command는 비워두고, Deploy command는 `npx wrangler deploy`.
 
 ## 채워야 할 곳
-`[YOUR PRICE]`, `[신청 링크]`, `[YOUR EMAIL]` 을 검색해서 실제 값으로 바꿔주세요.
+`[가격]` 을 검색해서 실제 값으로 바꿔주세요.
