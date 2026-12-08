@@ -248,3 +248,25 @@ a:hover { color: #7A2A20; }
   .menu-lines li { font-size: 16px; flex-wrap: wrap; }
   .mailbox { right: 18px; }
 }
+
+/* ===== Simplify (folders + content cards) ===== */
+.folder { --offset: 0 !important; }
+.folders { gap: 14px; }
+.folder-tab { padding: 7px 16px 4px; border-radius: 10px 10px 0 0; font-size: 11.5px; letter-spacing: .1em; }
+.folder-head { border-radius: 0 14px 14px 14px !important; padding: 22px 30px; }
+.folder[open] .folder-head { border-radius: 0 14px 0 0 !important; }
+.folder-detail { border-radius: 0 0 14px 14px; padding: 6px 30px 32px; }
+.folder-title { font-size: 24px; }
+.folder-sub { font-size: 15px; }
+.toggle { flex: 0 0 34px; height: 34px; border-width: 1.2px; }
+.toggle::before, .toggle::after { width: 12px; }
+.sticky, .sticky:nth-child(3n+2), .sticky:nth-child(3n) { --r: 0deg; background: none; padding: 0; border-radius: 14px; box-shadow: none; }
+.sticky:hover { transform: translateY(-3px); }
+.tape { display: none; }
+.note-inner { border-radius: 14px; min-height: 140px; border: 1px solid rgba(42,36,32,.12); }
+.stickies { gap: 20px; padding-top: 0; }
+@media (max-width: 640px) {
+  .folder-head { padding: 18px 20px; }
+  .folder-detail { padding: 6px 20px 26px; }
+  .folder-title { font-size: 21px; }
+}
