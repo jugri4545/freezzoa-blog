@@ -294,3 +294,19 @@ a:hover { color: var(--s-dark); }
 .n-pink, .n-blue, .n-red { --nb: var(--s3); --nd: var(--s-dark); }
 /* about highlight */
 .about-intro .award-line mark { background: rgba(207, 200, 90, .5); }
+
+/* ===== 3 key colors: olive + pink + sky ===== */
+:root { --p1: #DFA9B3; --p2: #EBC6C8; --p3: #F7E6E8; --p-dark: #A8455A; }
+/* folders: 01 olive / 02 pink / 03 sky / 04 pink */
+.f-mauve { --c: var(--p2); }
+.f-blue { --c: var(--s1); }
+.f-olive2 { --c: var(--s2); }
+.f-red { --c: var(--p1); --t: var(--ink); }
+.hl-olive { --hb: var(--o3); --hd: #A9A43A; }
+.hl-mauve, .hl-red { --hb: var(--p3); --hd: #C77588; }
+.hl-blue { --hb: var(--s3); --hd: #5C88C6; }
+/* content cards: one color per column */
+.n-olive, .n-blue { --nb: var(--o3); --nd: var(--o-dark); }
+.n-pink, .n-mauve { --nb: var(--p3); --nd: var(--p-dark); }
+.n-teal, .n-red { --nb: var(--s3); --nd: var(--s-dark); }
+.about-intro .award-line mark { background: rgba(235, 198, 200, .8); }
