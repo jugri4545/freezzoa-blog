@@ -270,3 +270,27 @@ a:hover { color: #7A2A20; }
   .folder-detail { padding: 6px 20px 26px; }
   .folder-title { font-size: 21px; }
 }
+
+/* ===== 2-key-color palette: sky + olive ===== */
+:root {
+  --o1: #CFC85A; --o2: #DDD98A; --o3: #ECEBC0; --o-dark: #7F7B1E;
+  --s1: #8DB0DC; --s2: #D6E8F5; --s3: #E7F1F9; --s-dark: #2B6CB0;
+}
+a:hover { color: var(--s-dark); }
+/* folders: 01 olive, 02 sky, 03 olive, 04 sky */
+.folder { --c: var(--o1); }
+.f-pink { --c: var(--o2); }
+.f-sky { --c: var(--o3); }
+.f-mauve { --c: var(--s2); }
+.f-blue { --c: var(--o1); }
+.f-olive2 { --c: var(--o2); }
+.f-red { --c: var(--s1); --t: var(--ink); }
+.f-red .detail-info { background: rgba(255,255,255,.35); }
+/* group title highlights */
+.hl-olive, .hl-blue { --hb: var(--o3); --hd: #A9A43A; }
+.hl-mauve, .hl-red { --hb: var(--s3); --hd: #5C88C6; }
+/* content cards: checkerboard olive / sky */
+.n-olive, .n-teal, .n-mauve { --nb: var(--o3); --nd: var(--o-dark); }
+.n-pink, .n-blue, .n-red { --nb: var(--s3); --nd: var(--s-dark); }
+/* about highlight */
+.about-intro .award-line mark { background: rgba(207, 200, 90, .5); }
